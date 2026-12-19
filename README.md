@@ -35,7 +35,7 @@
 
 **Стек:** WordPress, WooCommerce, PHP, JavaScript, SCSS.
 
-[Посмотреть сайт]([https://example.com](https://тканимаркет.рф/))
+[Посмотреть сайт «ТканиМаркет»](https://xn--80aapkidmg4anj.xn--p1ai/)
 
 ---
 
